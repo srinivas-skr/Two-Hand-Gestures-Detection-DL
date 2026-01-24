@@ -1,7 +1,9 @@
 # Virtual environment
+gesture_env/
 .venv/
 venv/
 env/
+ENV/
 
 # Python cache
 __pycache__/
